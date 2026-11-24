@@ -3,7 +3,7 @@ title: Week 14
 ---
 
 November 24
-: 23 - Introduction to Control
+: No Class - Thanksgiving Break (office hours held during class time)
 
 November 26
-: No Class - November Break
+: No Class - Thanksgiving

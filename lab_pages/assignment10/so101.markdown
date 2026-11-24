@@ -6,11 +6,16 @@ parent: SO-101 Robot Arms
 nav_order: 10
 ---
 
-The final two weeks will be spent preparing for the final lab presentations. As such, the deliverable for the "lab" component of assignment 10 has a different due date than the course material portion.
+The final weeks of the semester will be spent preparing your final project deliverables. The deliverables for the "lab" component of Assignment 10 have a different due date than the homework portion.
 
-Each group is asked to prepare a 5 minute presentation that includes the following:
-<!-- 1. One or more slides presenting your robot, including the number of joints and range of motion for each joint. This should be illustrated via a robot diagram -->
-1. One or more slides introducing the behavior that you set out to achieve on your robot.
-2. One or more slides explaining the procedure that you took to achieve your desired behavior. This should include a presentation of at least once concept from class (for example, if you use forward kinematics, please show at least one equation describing this computation)
-3. One or more slides with videos of the final behavior that you were able to achieve
-4. One slide discussing limitations of your approach and/or any challenges that you faced during the project.
+**All deliverables are due Monday, December 7th at 11:59pm.** Each group must submit:
+
+1. **A 1-2 minute video, uploaded to YouTube**, that introduces your project and shows your robot completing the task. The video must include a voiceover or captions explaining what is happening.
+2. **A 1-page written report** that explains:
+    - the overall goal of your project,
+    - the concept from the course that you implemented,
+    - the challenges you faced, and
+    - the contributions of each team member.
+3. **A peer evaluation form** from every group member: [https://forms.gle/VJTpY1nKhYH9ZtLHA](https://forms.gle/VJTpY1nKhYH9ZtLHA)
+
+The video replaces the slide-based 5-minute presentations from previous semesters. **We will watch the videos in class on Tuesday, December 8th, and every group member is expected to attend in person** (unless you talk to me in advance about an excused absence).
