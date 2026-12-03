@@ -11,7 +11,7 @@ usemathjax: true
 
 Forward kinematics, inverse kinematics, the manipulator Jacobian, and three methods for tracking a straight-line path on the PRRR manipulator from Midterm 2, with MuJoCo simulation videos.
 
-[Open the full page]({{ '/assets/quarto/straight-line-trajectories.html' | relative_url }}){: .btn .btn-primary target="_blank" }
+[Open the full page]({{ '/assets/quarto/straight-line-trajectories.html' | relative_url }}){: .btn .btn-primary }
 
 <iframe src="{{ '/assets/quarto/straight-line-trajectories.html' | relative_url }}"
         title="Straight-Line Trajectories for a PRRR Manipulator"
